@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eikko Ybanez - Growth operations</title>
-<meta name="description" content="Outbound infrastructure, automations, SEO, GEO and paid ads for founders and agencies. Documented, logged, and yours to keep.">
+<meta name="description" content="Outbound infrastructure, automations, SEO, GEO, paid ads and motion video for founders and agencies. Documented, logged, and yours to keep.">
 <link rel="icon" href="assets/favicon-portrait.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/favicon-portrait-180.png">
 <script data-goatcounter="https://eikko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -39,8 +39,8 @@ a{color:#2851E3;text-decoration:none}a:hover{color:#1C3BB0}
 .cl-track{animation:tw-slide-rev 40s linear infinite}.cl-track:hover{animation-play-state:paused}
 @media (max-width: 860px){.wgrid{grid-template-columns:1fr!important}}
 @media (prefers-reduced-motion:reduce){.cl-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;padding:16px 40px}}
-@media (max-width: 1100px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-@media (max-width: 600px){.sgrid{grid-template-columns:1fr!important}}
+.sgrid>div{grid-column:span 2}.sgrid>div:nth-child(n+4){grid-column:span 3} @media (max-width: 1100px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sgrid>div,.sgrid>div:nth-child(n+4){grid-column:auto}.sgrid>div:last-child{grid-column:1 / -1}}
+@media (max-width: 600px){.sgrid{grid-template-columns:1fr!important}.sgrid>div:last-child{grid-column:auto}}
 @media (max-width: 900px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media (max-width: 1100px){.egrid{grid-template-columns:1fr 1fr 1fr!important}.egrid .scol{grid-column:1 / -1}}
 @media (max-width: 700px){.egrid{grid-template-columns:1fr!important}}
@@ -68,7 +68,7 @@ a{color:#2851E3;text-decoration:none}a:hover{color:#1C3BB0}
 <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; border-top: 2px solid #111111; padding-top: 32px">
 <img src="assets/headshot.jpg" alt="Eikko Ybanez" style="flex: 0 0 300px; width: 300px; height: 360px; object-fit: cover; object-position: 50% 20%; display: block">
 <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-size: 26px; line-height: 1.4; letter-spacing: -0.01em; font-weight: 500">Outbound infrastructure, automations, SEO, GEO and paid ads for founders and agencies. Documented, logged, and yours to keep.</p>
+<p style="margin: 0; font-size: 26px; line-height: 1.4; letter-spacing: -0.01em; font-weight: 500">Outbound infrastructure, automations, SEO, GEO, paid ads and motion video for founders and agencies. Documented, logged, and yours to keep.</p>
 <div style="display: flex; gap: 12px; flex-wrap: wrap">
 <a href="https://calendar.app.google/zE6V5YPW2xtKCTFa7" target="_blank" rel="noopener" style="background: #111111; color: #FFFFFF; padding: 15px 28px; border-radius: 999px; font-weight: 600; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Book a 30-min call</a>
 
@@ -163,9 +163,9 @@ a{color:#2851E3;text-decoration:none}a:hover{color:#1C3BB0}
 <section id="services" style="max-width: 1280px; margin: 0 auto; padding: 64px 40px 64px; display: flex; flex-direction: column; gap: 32px; border-top: 1px solid #E6E6E6">
 <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
 <h2 style="margin: 0; font-family: 'Schibsted Grotesk', sans-serif; font-weight: 800; font-size: 72px; line-height: 0.95; letter-spacing: -0.05em">What I run</h2>
-<span style="font-family: 'Martian Mono', monospace; font-size: 13px; color: #5E5E5E">4 segments</span>
+<span style="font-family: 'Martian Mono', monospace; font-size: 13px; color: #5E5E5E">5 segments</span>
 </div>
-<div class="sgrid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
+<div class="sgrid" style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 12px; padding: 28px 28px 32px; border: 1px solid #E6E6E6; background: #FFFFFF; min-width: 0">
 <span style="font-family: 'Martian Mono', monospace; font-size: 13px; color: #5E5E5E">01</span>
 <h3 style="margin: 0; font-family: 'Schibsted Grotesk', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.02em">Email outbound infrastructure</h3>
@@ -182,6 +182,10 @@ a{color:#2851E3;text-decoration:none}a:hover{color:#1C3BB0}
 <span style="font-family: 'Martian Mono', monospace; font-size: 13px; color: #5E5E5E">04</span>
 <h3 style="margin: 0; font-family: 'Schibsted Grotesk', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.02em">Meta Ads, SEO and GEO</h3>
 <p style="margin: 0; color: #3A3A3A">WordPress, Semrush, AIOSEO and Meta Business, used to optimise your business in the digital world.</p>
+</div><div style="display: flex; flex-direction: column; gap: 12px; padding: 28px 28px 32px; border: 1px solid #E6E6E6; background: #FFFFFF; min-width: 0">
+<span style="font-family: 'Martian Mono', monospace; font-size: 13px; color: #5E5E5E">05</span>
+<h3 style="margin: 0; font-family: 'Schibsted Grotesk', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.02em">Motion graphics and video editing</h3>
+<p style="margin: 0; color: #3A3A3A">Product promos, explainers and talking-head edits, cut to the beat with voiceover, captions and sound design.</p>
 </div>
 </div>
 </section>
