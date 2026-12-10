@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeikkomae-work-mode.github.io/sitemap.xml
